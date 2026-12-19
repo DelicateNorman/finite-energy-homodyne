@@ -1,0 +1,12 @@
+symbol norm squared 2 kinetic 2 trap 2 sum 4
+symbol norm squared 2 kinetic 3 trap 3 sum 6
+symbol norm squared 2 kinetic 4 trap 4 sum 8
+symbol norm squared 2 kinetic 5 trap 5 sum 10
+symbol norm squared 2 kinetic 6 trap 6 sum 12
+symbol norm squared 2 kinetic 21/8 trap 27/8 sum 6
+s 0.13 angle 0.20 E 2.00009520 L1 0.314425191 <= 10.793970086
+s 0.13 angle 1.00 E 2.00009520 L1 1.336793002 <= 10.916627209
+s 1.50 angle 0.20 E 3.30055207 L1 0.073447914 <= 0.231665477
+s 1.50 angle 1.00 E 3.30055207 L1 0.663103756 <= 1.042788060
+s 4.00 angle 0.20 E 17.00000000 L1 0.000000255 <= 0.000000423
+s 4.00 angle 1.00 E 17.00000000 L1 0.011923300 <= 0.018729075

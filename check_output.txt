@@ -1,0 +1,16 @@
+exact Hermite densities, two origins: m = 1 E = 2
+exact Hermite densities, two origins: m = 2 E = 3
+exact Hermite densities, two origins: m = 3 E = 4
+exact Hermite densities, two origins: m = 4 E = 5
+exact Hermite densities, two origins: m = 5 E = 6
+exact Hermite densities, two origins: m = 8 E = 9
+exact Hermite densities, two origins: m = 11 E = 12
+exact Hermite densities, two origins: m = 17 E = 18
+Zak squares: d = (Fraction(-13, 31), Fraction(-15, 31)) half-width 1/384 min arc gap (turns) 2149/5952
+rejected: norm
+rejected: orthogonality
+rejected: energy
+rejected: law
+rejected: law
+rejected: arc overlap
+rejected: seam
